@@ -1,0 +1,10 @@
+2019-02-07
+
+Vad har jag gjort?
+Jag har skapat en basic mappstruktur. Layout och index slim filer. Jag har försökt att skapa en databas för användare som ska inkludera lösenord andvändarnamn id och email. Jag har gjort ett sekvensdiagram för inloggnings sidan.
+
+Vilka problem?
+Jag har svårt att ens börja.
+
+Vad ska du göra nästa gång?
+Jag ska försöka att göra mitt inloggningssystem, med sessions. Efter det kanske arbeta på generella designen på sidan och försöka att kopiera min CRUD kod som referens till hur man skapar användare.
