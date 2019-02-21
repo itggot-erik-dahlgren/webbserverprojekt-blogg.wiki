@@ -8,3 +8,9 @@ Jag har svårt att ens börja.
 
 Vad ska du göra nästa gång?
 Jag ska försöka att göra mitt inloggningssystem, med sessions. Efter det kanske arbeta på generella designen på sidan och försöka att kopiera min CRUD kod som referens till hur man skapar användare.
+
+2019-02-21
+
+Vad har ja gjort?
+Försökt med inloggningssystem
+
