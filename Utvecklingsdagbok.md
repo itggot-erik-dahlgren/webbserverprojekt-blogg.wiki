@@ -20,3 +20,14 @@ När lösenordet stämmer överens med SQL databasen så får jag felet "NameErr
 Vad ska du göra till nästa gång?
 Fixa inloggningssystemet.
 
+2019-02-28
+
+Vad har jag gjort?
+Jag har arbetat på inloggningssystemet. Jag märkte att lösenordet i databasen behöver vara krypterat för kunna jämföra lösenord på sidan.
+
+Vilka problem?
+Syntax error i create account del av kod.
+
+Vad ska du göra till nästa gång?
+Jag ska fixa syntaxerroret och helt fixa inloggningssystemet. 
+
