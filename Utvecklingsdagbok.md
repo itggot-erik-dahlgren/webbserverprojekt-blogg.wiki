@@ -11,6 +11,12 @@ Jag ska försöka att göra mitt inloggningssystem, med sessions. Efter det kans
 
 2019-02-21
 
-Vad har ja gjort?
-Försökt med inloggningssystem
+Vad har jag gjort?
+Utvecklat inloggningssystemet
+
+Vilka problem?
+När lösenordet stämmer överens med SQL databasen så får jag felet "NameError at /inlogg/verify".
+
+Vad ska du göra till nästa gång?
+Fixa inloggningssystemet.
 
