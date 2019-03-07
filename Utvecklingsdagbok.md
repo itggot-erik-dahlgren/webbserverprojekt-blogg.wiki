@@ -31,3 +31,12 @@ Syntax error i create account del av kod.
 Vad ska du göra till nästa gång?
 Jag ska fixa syntaxerroret och helt fixa inloggningssystemet. 
 
+2019-03-07
+Vad har jag gjort?
+Jag har fixat min profilsida med sessions. Dock fungerar inte min unika sida på flera konton. Jag har gjort så att användare kan lägga ut posts i en databas. 
+
+Vilka problem?
+Min kod som försöker göra en unik profilsida redirect("/profile/:Username") verkar inte fungera. Ska investigera nästa lektion. 
+
+Vad ska du göra till nästa gång?
+Jag ska fixa så att flera användare kan ha unika profilsidor. Jag ska fixa så att flera användare kan posta inlägg på sina profilsidro och dessa inlägg ska vara synliga på sidan.
