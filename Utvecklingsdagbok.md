@@ -40,3 +40,13 @@ Min kod som försöker göra en unik profilsida redirect("/profile/:Username") v
 
 Vad ska du göra till nästa gång?
 Jag ska fixa så att flera användare kan ha unika profilsidor. Jag ska fixa så att flera användare kan posta inlägg på sina profilsidro och dessa inlägg ska vara synliga på sidan.
+
+2019-03-14
+Vad har jag gjort?
+Jag tror jag lyckades med redirect(":id/profile") delen av min kod. Jag lade till kolumner i posts tabellen i databasen. Jag gjorde det möjligt att gå till profle sidan med mindre klick även om just nu kan man komma in utan vara inloggad.
+
+Vilka problem?
+Man kan komma in utan vara inloggad i profile sidan, vet inte riktigt hur jag ska lösa detta. Jag vill kunna printa ut mina post inlägg, har svårt att förstå hur. Det är generellt sätt svårt att hitta information om hur man löser sådana problem utan att fråga konstant andra.
+
+Vad ska du göra till nästa gång?
+Visa upp inlägg, kunna redigera inlägg, ta bort inlägg. Jag vill ha en stop mekanism för att man måste vara inloggad.
